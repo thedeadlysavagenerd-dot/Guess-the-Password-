@@ -1,7 +1,7 @@
 import java.util.Scanner;
 import java.util.Random;
 
-public class Guess-the-Password(V1) {
+public class GuessThePassword {
     public static void main (String[] diarrhea) {
         Scanner scanner = new Scanner(System.in);
         Random random = new Random();
